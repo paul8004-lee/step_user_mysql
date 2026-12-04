@@ -1,0 +1,8 @@
+$kind: collection
+variables:
+  - key: json_web_token_118t
+    secret: true
+    disabled: false
+  - key: expired
+    value: ""
+    disabled: false
